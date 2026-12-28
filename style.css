@@ -1,1 +1,98 @@
-/*# sourceMappingURL=style.css.map */
+@charset "UTF-8";
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  margin: 0;
+  font-family: "inter", sans-serif;
+  background-color: #FCF7F0;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  font-family: "lato", sans-serif;
+  font-weight: 800;
+  margin: 0;
+  /*padding: 1rem;*/
+}
+
+h1 {
+  font-size: 2, 3rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+nav {
+  background-color: #BA822D;
+  padding: 1rem;
+  display: flex;
+}
+nav .logo {
+  height: 2.3rem;
+  width: auto;
+}
+
+nav #bars {
+  display: flex;
+  border: none;
+  background-color: transparent;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+}
+
+nav ul {
+  display: none;
+  height: auto;
+  border-top: 4px solid #2e7386;
+  flex-direction: column;
+}
+
+nav ul li {
+  display: flex;
+  justify-content: center;
+}
+
+/*nav {
+  background-color: $nav-bg-color;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+
+  // Fast højde og automatisk bredde bevarer logoets proportioner.
+  .logo {
+    height: 50px;
+    width: auto;
+  }
+
+  // Beholder listens semantiske HTML, men fjerner standardpunkter og indrykning.
+  // gap giver ensartet afstand mellem menupunkterne.
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  // Block gør linkets padding til en del af det klikbare område.
+  a {
+    display: block;
+    padding: 0.5rem 0;
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: $black;
+  }
+}*//*# sourceMappingURL=style.css.map */
